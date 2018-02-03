@@ -29,7 +29,9 @@ I suggest, study recent shubra Ranjan (Vajiram and Ravi) madam notes. that is on
 Standard books are
 
 <a href='https://www.gurutechy.com/prepare-gs-paper-1/'>upsc paper 1</a>
+
 <a href='https://www.gurutechy.com/prepare-gs-paper-3/'>general studies syllabus</a>
+
 <a href='https://www.gurutechy.com/prepare-general-studies-ias-prelims/'>upsc prelims preparation</a>
 
 
