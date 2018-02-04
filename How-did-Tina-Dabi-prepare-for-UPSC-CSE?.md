@@ -26,6 +26,10 @@ MY answers to those people is , there are people who are not so economically sta
 
 If this abuse stops , every citizen of INDIA will be out of their missery caused due to greed of upper castes centuries ago ! Call me jelous or anything , I don't care , I made my point .
 
+The UPSC Prelims exam is the first hurdle to jump over if you have the IAS as your dream destination. The prelims exam 2017 got over a few days ago and as usual, some candidates were surprised and others were downright shocked at the paper. There is only one thing predictable about the UPSC and it is that it is unpredictable! If you are planning to take the 2018 UPSC Prelims, you have to make plans right now and get into action mode as soon as you can. This article brings to you 2016 IAS topper Tina Dabi’s preparation plan for the prelims exam.
+
+If you are confused about how to make a study plan or are clueless as to how to divide your day into perfect slots of studies and leisure, don’t worry. Take help from the topper herself. This study plan worked wonders for Tina Dabi and it could do for you too. Just remember to tweak it according to your personal likes and aptitude.
+
 For my strategy please follow the below link( as I won’t be able to tell you about her strategy for UPSC)-
 
 <a href='https://www.gurutechy.com/ias-officer-salary/'>ias salary and perks</a>
